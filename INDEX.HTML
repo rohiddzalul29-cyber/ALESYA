@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes"
+    />
+    <title>🌈 Ramadhan Alesya 2026 ✨ biru cerita manis</title>
+    <style>
+      /* ===== FONT GEMOY ===== */
+      @import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;800&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        /* biru muda super soft — seperti langit pagi ramadhan */
+        background: linear-gradient(145deg, #c1e3fe 0%, #aad0f5 100%);
+        font-family: "Quicksand", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      /* 🔮 bintang gemini yang tetep kinclong (warna emas lembut biar cocok di biru) */
+      .star {
+        position: absolute;
+        pointer-events: none;
+        width: 5px;
+        height: 5px;
+        background: #fffbe3;
+        border-radius: 50%;
+        box-shadow: 0 0 16px 6px #fdffc0;
+        animation:
+          twinkle 3s infinite ease-in-out,
+          float 8s infinite alternate;
+        z-index: 2;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.4;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.6);
+          background: #ffe18a;
+        }
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0) translateX(0);
+        }
+        100% {
+          transform: translateY(-25px) translateX(15px);
+        }
+      }
+
+      .star:nth-child(1) {
+        top: 4%;
+        left: 7%;
+        animation-duration: 3.8s, 6s;
+      }
+      .star:nth-child(2) {
+        top: 18%;
+        left: 88%;
+        width: 9px;
+        height: 9px;
+        animation-duration: 5s, 7.5s;
+      }
+      .star:nth-child(3) {
+        top: 68%;
+        left: 10%;
+        animation-duration: 4s, 5.8s;
+      }
+      .star:nth-child(4) {
+        top: 84%;
+        left: 92%;
+        width: 7px;
+        height: 7px;
+        animation-duration: 6.2s, 8.5s;
+      }
+      .star:nth-child(5) {
+        top: 27%;
+        left: 40%;
+        animation-duration: 4.5s, 6.2s;
+      }
+      .star:nth-child(6) {
+        top: 55%;
+        left: 17%;
+        width: 8px;
+        height: 8px;
+        animation-duration: 3s, 7s;
+      }
+      .star:nth-child(7) {
+        top: 91%;
+        left: 67%;
+        animation-duration: 5.8s, 7.1s;
+      }
+      .star:nth-child(8) {
+        top: 12%;
+        left: 22%;
+        width: 5px;
+        animation-duration: 4.7s, 5.2s;
+      }
+
+      /* awan-awan imut — warnanya putih hangar */
+      .cloud {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 80% 20% 70% 30% / 40% 50% 50% 60%;
+        filter: blur(6px);
+        z-index: 1;
+        animation: cloudMove 22s infinite linear;
+      }
+
+      .cloud1 {
+        width: 190px;
+        height: 75px;
+        top: 10%;
+        left: -200px;
+        background: rgba(255, 250, 260, 0.8);
+        animation-duration: 32s;
+      }
+
+      .cloud2 {
+        width: 250px;
+        height: 95px;
+        bottom: 12%;
+        right: -200px;
+        background: rgba(250, 245, 255, 0.7);
+        animation: cloudMoveReverse 28s infinite linear;
+      }
+
+      @keyframes cloudMove {
+        0% {
+          transform: translateX(-150px);
+        }
+        100% {
+          transform: translateX(120vw);
+        }
+      }
+      @keyframes cloudMoveReverse {
+        0% {
+          transform: translateX(150px);
+        }
+        100% {
+          transform: translateX(-120vw);
+        }
+      }
+
+      /* 🍥 card utama — pakai warna lembut + blur */
+      .card {
+        max-width: 1300px;
+        width: 100%;
+        background: rgba(255, 254, 250, 0.85);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 5px solid #ffffffef;
+        border-radius: 80px 80px 60px 60px;
+        box-shadow:
+          0 30px 40px rgba(41, 128, 185, 0.25),
+          0 20px 25px rgba(21, 114, 164, 0.25),
+          inset 0 2px 12px #d7f0ff;
+        padding: 30px 20px;
+        position: relative;
+        z-index: 10;
+        animation: masuk 0.9s cubic-bezier(0.21, 0.98, 0.35, 1.2);
+      }
+
+      @keyframes masuk {
+        0% {
+          opacity: 0;
+          transform: scale(0.8) rotate(-1deg);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) rotate(0deg);
+        }
+      }
+
+      /* header gemoy + warna biru accent */
+      .header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .header h1 {
+        font-size: clamp(2rem, 10vw, 3.8rem);
+        font-weight: 800;
+        color: #1f587c; /* biru tua gemoy */
+        text-shadow:
+          4px 4px 0 #b5dcff,
+          7px 7px 0 rgba(168, 218, 255, 0.7);
+        background: #ebf7ffd0;
+        display: inline-block;
+        padding: 0.3rem 2rem;
+        border-radius: 120px;
+        border: 5px solid white;
+        box-shadow: 0 8px 0 #5096c0;
+        animation: wiggle 3s infinite;
+        letter-spacing: 2px;
+      }
+
+      @keyframes wiggle {
+        0%,
+        100% {
+          transform: rotate(0deg);
+        }
+        25% {
+          transform: rotate(1deg);
+        }
+        75% {
+          transform: rotate(-1deg);
+        }
+      }
+
+      .header h2 {
+        font-size: clamp(1.5rem, 6vw, 2.5rem);
+        color: #12507a;
+        background: #e0f0ffed;
+        display: inline-block;
+        padding: 0.3rem 1.8rem;
+        border-radius: 60px;
+        margin-top: 12px;
+        border: 4px dotted #5ba9d6;
+        font-weight: 700;
+      }
+
+      .emojis {
+        font-size: 2.5rem;
+        filter: drop-shadow(0 8px 8px #86b9dd);
+        margin: 10px 0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .emojis span {
+        display: inline-block;
+        animation: bounceEmoji 2.4s infinite;
+      }
+      .emojis span:nth-child(2) {
+        animation-delay: 0.3s;
+      }
+      .emojis span:nth-child(3) {
+        animation-delay: 0.6s;
+      }
+      .emojis span:nth-child(4) {
+        animation-delay: 0.9s;
+      }
+      .emojis span:nth-child(5) {
+        animation-delay: 1.2s;
+      }
+
+      @keyframes bounceEmoji {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      /* tabel responsif tetap cantik */
+      .schedule-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 12px;
+      }
+
+      @media (max-width: 650px) {
+        .schedule-table,
+        .schedule-table tbody,
+        .schedule-table tr,
+        .schedule-table td,
+        .schedule-table th {
+          display: block;
+          width: 100%;
+        }
+        .schedule-table thead {
+          display: none;
+        }
+        .schedule-table tr {
+          margin-bottom: 25px;
+          background: transparent;
+        }
+        .day-column {
+          font-size: 2rem !important;
+          padding: 15px !important;
+          border-radius: 60px 60px 20px 20px !important;
+          width: 100% !important;
+          display: block;
+          margin-bottom: 10px;
+          text-align: center;
+        }
+        .schedule-table td {
+          padding: 18px 12px !important;
+        }
+        .activity-list li {
+          font-size: 1.2rem;
+        }
+      }
+
+      .schedule-table th {
+        background: #81c3f0;
+        color: #0a364f;
+        font-size: 1.6rem;
+        padding: 16px 10px;
+        border-radius: 50px 50px 20px 20px;
+        box-shadow:
+          0 7px 0 #4483af,
+          0 10px 16px #c2e2ff;
+        border: 3px solid white;
+        font-weight: 800;
+      }
+
+      .day-column {
+        background: #c6e5ff;
+        font-weight: 800;
+        font-size: 1.8rem;
+        color: #0f4970;
+        text-align: center;
+        width: 130px;
+        border-radius: 70px;
+        box-shadow:
+          inset 0 -3px 0 #96c8f0,
+          0 7px 0 #3675a0;
+        border: 3px solid white;
+        transition: 0.2s;
+      }
+      .day-column:hover {
+        transform: scale(1.02);
+        background: #caeaff;
+      }
+
+      .schedule-table td {
+        background: #fefdff;
+        padding: 20px 18px;
+        border-radius: 40px;
+        box-shadow:
+          0 6px 0 #73b3dd,
+          0 12px 20px #cbe5fe;
+        border: 3px solid white;
+      }
+
+      .activity-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .activity-list li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 15px 0;
+        background: #ecf7ff;
+        padding: 12px 18px;
+        border-radius: 50px;
+        border: 3px solid white;
+        box-shadow:
+          0 3px 0 #98c2e5,
+          inset 0 1px 6px white;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: 0.2s;
+      }
+
+      .activity-list li:hover {
+        background: #d7edff;
+        transform: translateX(6px);
+      }
+
+      .jam-badge {
+        background: #4794c9;
+        color: white;
+        padding: 5px 14px;
+        border-radius: 40px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        display: inline-block;
+        margin-left: auto;
+        box-shadow: 0 4px 0 #286187;
+        border: 2px solid #daf1ff;
+        white-space: nowrap;
+      }
+
+      .jam-wib {
+        background: #a3cff8;
+        padding: 8px 18px;
+        border-radius: 60px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 800;
+        color: #0b2c41;
+        border: 3px solid white;
+        box-shadow: 0 4px 0 #4280aa;
+        margin-top: 15px;
+        font-size: 1rem;
+        transition: 0.2s;
+      }
+      .jam-wib:hover {
+        background: #8cc0f0;
+        transform: scale(1.02);
+      }
+
+      /* note spesial — warna biru pastel seger */
+      .note-spesial {
+        background: #c6e2ff;
+        border-radius: 70px;
+        padding: 20px 25px;
+        margin: 35px 0 25px;
+        border: 5px dashed #2f7fb5;
+        box-shadow:
+          0 12px 0 #6c98bb,
+          0 12px 20px #b8d6f5;
+        font-weight: 700;
+        font-size: clamp(1rem, 4vw, 1.5rem);
+        color: #054061;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        animation: pulse-note 2s infinite alternate;
+      }
+
+      @keyframes pulse-note {
+        0% {
+          border-color: #4694cf;
+          transform: scale(1);
+          background: #cae5ff;
+        }
+        100% {
+          border-color: #98c6f0;
+          transform: scale(1.01);
+          background: #def0ff;
+        }
+      }
+
+      .note-spesial span {
+        background: white;
+        padding: 12px 25px;
+        border-radius: 70px;
+        border: 4px solid #9acdf5;
+        font-size: 1.2rem;
+      }
+
+      /* motto super keren — pelangi ala biru 🩵 */
+      .motto {
+        background: #afd8fa;
+        border-radius: 100px 20px 100px 20px;
+        padding: 25px 30px;
+        font-size: clamp(1.4rem, 5vw, 2.3rem);
+        font-weight: 800;
+        color: #023047;
+        text-align: center;
+        border: 6px solid #fefbe3;
+        box-shadow:
+          0 15px 0 #3e7aa3,
+          inset 0 -5px 0 #d2ecff;
+        margin-top: 35px;
+        line-height: 1.5;
+        background: linear-gradient(145deg, #c3e2fc, #b1d9ff);
+        animation: warna-berubah 4s infinite alternate;
+      }
+
+      @keyframes warna-berubah {
+        0% {
+          background: #b7dcfd;
+          border-color: #fffacd;
+        }
+        50% {
+          background: #ffd9f0;
+          border-color: #b0d6ff;
+        } /* sedikit pink lucu */
+        100% {
+          background: #ffe0b5;
+          border-color: #b1e0ff;
+        }
+      }
+
+      .motto::before,
+      .motto::after {
+        content: "✨";
+        font-size: 2.5rem;
+        margin: 0 15px;
+        display: inline-block;
+        animation: spin-star 3s infinite linear;
+      }
+
+      @keyframes spin-star {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .footer-emojis {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        font-size: 2.2rem;
+        margin: 25px 0 0;
+        filter: drop-shadow(0 6px 8px #98c3e2);
+        flex-wrap: wrap;
+      }
+
+      .footer-emojis span {
+        animation: footerBounce 2s infinite;
+      }
+      .footer-emojis span:nth-child(2) {
+        animation-delay: 0.3s;
+      }
+      .footer-emojis span:nth-child(3) {
+        animation-delay: 0.6s;
+      }
+      .footer-emojis span:nth-child(4) {
+        animation-delay: 0.9s;
+      }
+
+      @keyframes footerBounce {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0);
+        }
+        50% {
+          transform: translateY(-8px) rotate(5deg);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .jam-badge {
+          white-space: normal;
+          font-size: 0.8rem;
+          padding: 4px 8px;
+        }
+        .activity-list li {
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- bintang + awan -->
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+
+    <div class="card">
+      <div class="header">
+        <div class="emojis">
+          <span>🐣</span> <span>🌙</span> <span>🍬</span> <span>🦄</span>
+          <span>🧸</span>
+        </div>
+        <h1>BULAN RAMADHAN 2026</h1>
+        <h2>🌸 JADWAL KEGIATAN ALESYA 🌸</h2>
+      </div>
+
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>HARI</th>
+            <th>AKTIVITAS & WAKTU (WIB)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="day-column">🐼 SENIN</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏫 PULANG SEKOLAH</li>
+                <li>
+                  📖 LES TAHFIZH LABIBAH
+                  <span class="jam-badge">13.00 - 14.30</span>
+                </li>
+                <li>
+                  🧮 LES MTK LABIBAH
+                  <span class="jam-badge">15.00 - 16.30</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 13.00–14.30 & 15.00–16.30</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🐸 SELASA</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏫 PULANG SEKOLAH</li>
+                <li>
+                  📖 LES TAHFIZH LABIBAH
+                  <span class="jam-badge">13.00 - 14.30</span>
+                </li>
+                <li>
+                  🏀 EKSKLUSI BASKET
+                  <span class="jam-badge">16.30 - 17.30</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 13.00–14.30 & 16.30–17.30</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🐨 RABU</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏫 PULANG SEKOLAH</li>
+                <li>
+                  📚 LES LPAS LABIBAH
+                  <span class="jam-badge">13.30 - 15.00</span>
+                </li>
+                <li>
+                  🇬🇧 LES INGGRIS HIGH PLAYER
+                  <span class="jam-badge">16.20 - 17.35</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 13.30–15.00 & 16.20–17.35</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🐥 KAMIS</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏫 PULANG SEKOLAH</li>
+                <li>
+                  📖 LES TAHFIZH LABIBAH
+                  <span class="jam-badge">12.00 - 13.30</span>
+                </li>
+                <li>
+                  🏀 EKSKLUSI BASKET
+                  <span class="jam-badge">13.30 - 14.30</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 12.00–13.30 & 13.30–14.30</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🦊 JUM'AT</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏫 PULANG SEKOLAH</li>
+                <li>
+                  🧮 LES MTK LABISAH
+                  <span class="jam-badge">12.00 - 13.30</span>
+                </li>
+                <li>
+                  📖 LES TAFFIE LABISAH
+                  <span class="jam-badge">13.30 - 14.30</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 12.00–13.30 & 13.30–14.30</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🐝 SABTU</td>
+            <td>
+              <ul class="activity-list">
+                <li>
+                  🇬🇧 LES INGGRIS HIGH PLAYER
+                  <span class="jam-badge">16.20 - 17.35</span>
+                </li>
+              </ul>
+              <div class="jam-wib">⏰ 16.20–17.35</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-column">🌈 AHAD</td>
+            <td>
+              <ul class="activity-list">
+                <li>🏀 EKSKLUSI BASKET</li>
+              </ul>
+              <div class="jam-wib">⏰ (JAM WIB, cek jadwal ya!)</div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-spesial">
+        <span
+          >📌 JAM LES TAHFIZH SEBAIKNYA 14.00 - 15.30 WIB (DI SESUAIKAN)
+          ✨</span
+        >
+        <span>⏰ WIB</span>
+      </div>
+
+      <div class="motto">
+        🌟 SEMOGA ALESYA MENJADI ANAK, CERDAS, BERAKHLAK, SUKSES DUNIA AKHIRAT
+        🌟
+      </div>
+
+      <div class="footer-emojis">
+        <span>🧁</span> <span>🍭</span> <span>🎈</span> <span>🫧</span>
+        <span>🌸</span> <span>🐇</span>
+      </div>
+      <p
+        style="
+          text-align: center;
+          color: #1f6996;
+          font-weight: 700;
+          margin-top: 20px;
+        "
+      >
+        ✨ Semangat Alesya! Ramadhan biru ceria ✨
+      </p>
+    </div>
+
+    <script>
+      (function () {
+        console.log("🌈 Latar biru manis untuk Ramadhan Alesya 2026 🫧");
+      })();
+    </script>
+  </body>
+</html>
